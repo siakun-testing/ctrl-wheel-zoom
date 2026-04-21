@@ -1,0 +1,10 @@
+{
+  "id": "ctrl-wheel-zoom",
+  "name": "Ctrl Wheel Zoom",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Ctrl + mouse wheel to zoom the entire UI proportionally (Notion-style), using Electron webFrame zoom factor.",
+  "author": "siakun",
+  "authorUrl": "https://github.com/siakun-testing",
+  "isDesktopOnly": true
+}
